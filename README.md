@@ -14,3 +14,17 @@ https://github.com/as4918/jims-delhi-club
 - Vite
 - CSS
 - Lucide React
+
+## Run Locally
+
+1. Clone this repository.
+2. Open the project folder in your terminal.
+3. Install dependencies:
+
+   npm install
+
+4. Start the development server:
+
+   npm run dev
+
+5. Open the local URL shown in the terminal.
